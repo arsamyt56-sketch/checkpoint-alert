@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0e15">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Checkpoints">
+  <meta name="description" content="Get notified about officially announced DUI checkpoints near you.">
+  <title>Checkpoint Alert</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <img src="icons/icon.svg" alt="" class="logo" width="38" height="38">
+        <div>
+          <h1>Checkpoint Alert</h1>
+          <p id="place" class="place">Finding your location…</p>
+        </div>
+      </div>
+      <button id="settingsBtn" class="icon-btn" aria-label="Settings">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.5" fill="var(--panel)"/>
+          <line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.5" fill="var(--panel)"/>
+        </svg>
+      </button>
+    </header>
+
+    <div id="banner" class="banner" hidden>
+      <p id="bannerText"></p>
+      <button id="bannerBtn" type="button" hidden></button>
+    </div>
+
+    <div class="map-wrap">
+      <div id="map" aria-label="Map of checkpoints near you"></div>
+      <button id="recenter" class="map-btn" type="button" aria-label="Center on me">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/>
+          <line x1="12" y1="1.5" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22.5"/>
+          <line x1="1.5" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22.5" y2="12"/>
+        </svg>
+      </button>
+    </div>
+
+    <section class="list-section">
+      <div class="list-head">
+        <h2>Near you</h2>
+        <button id="radiusLabel" class="link-btn" type="button">within 5 mi</button>
+      </div>
+      <ul id="list" class="list"></ul>
+      <div id="empty" class="empty" hidden>
+        <p id="emptyTitle" class="empty-title"></p>
+        <p id="emptyBody" class="muted"></p>
+        <button id="emptyDemo" class="ghost" type="button" hidden>Show demo checkpoints</button>
+      </div>
+    </section>
+
+    <aside class="ride">
+      <div>
+        <strong>Been drinking?</strong>
+        <span class="muted">Get a ride home instead.</span>
+      </div>
+      <div class="ride-links">
+        <a href="https://m.uber.com/ul/" target="_blank" rel="noopener">Uber</a>
+        <a href="https://ride.lyft.com/" target="_blank" rel="noopener">Lyft</a>
+      </div>
+    </aside>
+
+    <p class="fine">
+      Only shows checkpoints publicly announced by law enforcement.
+      <span id="updated"></span>
+    </p>
+  </div>
+
+  <dialog id="settings" class="sheet">
+    <form method="dialog">
+      <h2>Settings</h2>
+      <label class="row">
+        <span>Alert me within</span>
+        <select id="radius">
+          <option value="1">1 mile</option>
+          <option value="3">3 miles</option>
+          <option value="5">5 miles</option>
+          <option value="10">10 miles</option>
+          <option value="25">25 miles</option>
+        </select>
+      </label>
+      <div class="row">
+        <span>
+          Notifications
+          <small id="notifHint" class="muted block"></small>
+        </span>
+        <button type="button" id="notifBtn" class="pill">Turn on</button>
+      </div>
+      <label class="row" id="wakeRow">
+        <span>
+          Keep screen on
+          <small class="muted block">Handy with your phone in a dash mount</small>
+        </span>
+        <input type="checkbox" id="wake" class="switch">
+      </label>
+      <label class="row">
+        <span>
+          Demo checkpoints
+          <small class="muted block">Adds fake checkpoints around you to try the alerts</small>
+        </span>
+        <input type="checkbox" id="demo" class="switch">
+      </label>
+      <button class="primary" value="close">Done</button>
+    </form>
+  </dialog>
+
+  <div id="toasts" class="toasts" aria-live="assertive"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
