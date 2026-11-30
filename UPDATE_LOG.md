@@ -2,6 +2,12 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 21:30 UTC
+Added:
+- thp-robertson-2026-12-04: US 31W at New Hall Rd, White House TN, 9-11 pm CT (https://mainstreetmediatn.com/articles/gallatinnews/thp-plans-sobriety-checkpoint-near-robertson-sumner-line/). Coordinates = north end of New Hall Rd (Overpass unreachable; approximate).
+- mppd-2026-12-05: Monterey Park CA, undisclosed, 6 pm-2 am (https://gsmglobalnews.com/article/d20261130-mail-montereydui2.html; news site citing the PD's Nov 30 release, PD page not opened).
+Skipped: other THP December checkpoints (WVLT list has no times); Wasco CA Dec 19 (beyond 14 days); Monongalia WV Dec 11 (aggregator only). Nothing removed/updated. Blocked: tn.gov (403), Overpass API.
+
 ## 2026-11-30 15:15 UTC
 No changes to the list. Nothing expired; no listed checkpoint starts within 2 days. Searches (general, WV, CA, state police, Dec 4-12 dates) found only 2023-2025 announcements.
 Skipped: Tennessee Highway Patrol's official Dec 2026 PDF (tn.gov/.../thp-checkpoints/2026/DECEMBER.pdf) lists many sobriety checkpoints (e.g. 12/4 Knox, Blount, Bradley, Franklin, Davidson, Robertson, Hawkins, Pickett, Cannon, Cumberland, Smith, Hickman, Bedford; 12/5 McMinn, Obion; 12/8 DeKalb; 12/11 Anderson, Knox, Rutherford, Cocke, Sullivan, Putnam, Bedford, Marshall, Giles, Carroll) but gives dates and places only, no start/end times, so none added (no guessing). Needs a source with times, or a decision to use a default window.
