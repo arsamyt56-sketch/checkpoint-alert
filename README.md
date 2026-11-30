@@ -1,4 +1,4 @@
-# Checkpoint Alert
+# Checkpoint Tonight
 
 A phone web app that finds your location, shows officially announced DUI checkpoints
 in your area, and alerts you:

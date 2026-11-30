@@ -1,5 +1,5 @@
 {
-  "name": "Checkpoint Alert",
+  "name": "Checkpoint Tonight",
   "short_name": "Checkpoints",
   "description": "Get notified about officially announced DUI checkpoints near you.",
   "start_url": "./",

@@ -3,7 +3,7 @@
   "checkpoints": [
     {
       "id": "wvsp-wood-2026-12-03",
-      "location": "WV Route 95 at Kemper Street",
+      "location": "WV 95 at Kemper St",
       "city": "Parkersburg, WV",
       "agency": "West Virginia State Police",
       "lat": 39.246592,
@@ -15,37 +15,38 @@
     },
     {
       "id": "wvsp-raleigh-2026-12-04",
-      "location": "US 19 (Eisenhower Dr), 0.1 mi south of Johnstown Rd",
+      "location": "US 19 at Johnstown Rd",
       "city": "Beckley, WV",
       "agency": "West Virginia State Police",
       "lat": 37.78116,
       "lng": -81.16727,
       "start": "2026-12-04T18:00:00-05:00",
       "end": "2026-12-05T00:00:00-05:00",
-      "note": "Police run a checkpoint at this spot most Decembers. This is the 2026 one, announced Nov 16, 2026.",
+      "note": "About 0.1 mi south of the Johnstown Rd intersection, on Eisenhower Dr. Police run a checkpoint here most Decembers; this is the 2026 one, announced Nov 16, 2026.",
       "source": "https://www.yahoo.com/news/articles/dui-checkpoint-held-part-raleigh-221924796.html"
     },
     {
       "id": "wvsp-nicholas-2026-12-05",
-      "location": "WV Route 41, between Old Wilderness Rd and Vaught St",
+      "location": "WV 41 near Vaught St",
       "city": "Summersville, WV",
       "agency": "West Virginia State Police",
       "lat": 38.275263,
       "lng": -80.850012,
       "start": "2026-12-05T18:00:00-05:00",
       "end": "2026-12-06T00:00:00-05:00",
-      "source": "https://www.lootpress.com/west-virginia-state-police-to-conduct-dui-checkpoint-in-nicholas-county/"
+      "source": "https://www.lootpress.com/west-virginia-state-police-to-conduct-dui-checkpoint-in-nicholas-county/",
+      "note": "Between Old Wilderness Rd and Vaught St."
     },
     {
       "id": "wvsp-barbour-2026-12-10",
-      "location": "US 250 at 16012 Barbour County Hwy",
+      "location": "US 250 north of WV 38",
       "city": "Philippi, WV",
       "agency": "West Virginia State Police, Philippi Detachment",
       "lat": 39.138539,
       "lng": -80.025617,
       "start": "2026-12-10T18:00:00-05:00",
       "end": "2026-12-11T00:00:00-05:00",
-      "note": "About 1.4 miles north of State Route 38. Backup location: S. Main Street and the Blue and Gray Expressway.",
+      "note": "At 16012 Barbour County Hwy, about 1.4 miles north of State Route 38. Backup location: S. Main Street and the Blue and Gray Expressway.",
       "source": "https://www.wdtv.com/2026/11/23/dui-checkpoint-planned-barbour-county/"
     },
     {
