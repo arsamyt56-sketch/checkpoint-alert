@@ -10,7 +10,7 @@
       "lng": -81.577298,
       "start": "2026-12-03T18:00:00-05:00",
       "end": "2026-12-04T00:00:00-05:00",
-      "note": "Backup location: WV Route 47 in front of the State Police Parkersburg Detachment.",
+      "note": "Backup spot: WV 47 at the State Police Parkersburg Detachment.",
       "source": "https://www.wtap.com/2026/11/25/sobriety-checkpoint-planned-wood-county-dec-3/"
     },
     {
@@ -22,7 +22,7 @@
       "lng": -81.16727,
       "start": "2026-12-04T18:00:00-05:00",
       "end": "2026-12-05T00:00:00-05:00",
-      "note": "About 0.1 mi south of the Johnstown Rd intersection, on Eisenhower Dr. Police run a checkpoint here most Decembers; this is the 2026 one, announced Nov 16, 2026.",
+      "note": "0.1 mi south of the Johnstown Rd intersection. Announced Nov 16, 2026.",
       "source": "https://www.yahoo.com/news/articles/dui-checkpoint-held-part-raleigh-221924796.html"
     },
     {
@@ -46,7 +46,7 @@
       "lng": -80.025617,
       "start": "2026-12-10T18:00:00-05:00",
       "end": "2026-12-11T00:00:00-05:00",
-      "note": "At 16012 Barbour County Hwy, about 1.4 miles north of State Route 38. Backup location: S. Main Street and the Blue and Gray Expressway.",
+      "note": "1.4 mi north of WV 38. Backup spot: S. Main St at the Blue and Gray Expressway.",
       "source": "https://www.wdtv.com/2026/11/23/dui-checkpoint-planned-barbour-county/"
     },
     {
@@ -59,7 +59,7 @@
       "exact": false,
       "start": "2026-12-12T20:00:00-08:00",
       "end": "2026-12-13T03:00:00-08:00",
-      "note": "DUI and driver's license checkpoint. Police haven't said where in the city it will be.",
+      "note": "DUI and license checkpoint. Exact spot not announced.",
       "source": "https://orangecountytribune.com/2026/11/26/dui-cdl-checkpoint-dec-12-13/"
     }
   ]
