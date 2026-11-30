@@ -1,25 +1,25 @@
-# Checkpoint Tonight
+# Checkpoint Tonight website
 
-A phone web app that finds your location, shows officially announced DUI checkpoints
-in your area, and alerts you:
+This repository is the public website at https://checkpointtonight.com (served by GitHub Pages)
+and the live checkpoint list the iPhone app downloads.
 
-- **"DUI checkpoint in your area"** when one inside your radius is active, or starts within 12 hours
-- **"Checkpoint ahead"** when you're within 1 mile of an active one
+| Path | What it is |
+| --- | --- |
+| `index.html`, `site.css` | Homepage: what the app does, the announced-checkpoint list, how it works, FAQ |
+| `checkpoints.json` | The live list. The iPhone app and the map read it. |
+| `tools/build_site.py` | Writes the checkpoint list into `index.html` and refreshes `sitemap.xml`. Run it after every change to `checkpoints.json`. |
+| `map/` | The live map in the browser |
+| `privacy.html`, `support.html` | Required by the App Store |
+| `robots.txt`, `sitemap.xml`, `llms.txt` | For search engines and AI assistants |
+| `UPDATE_LOG.md` | What the twice-daily update agent changed |
 
-Each alert fires once per checkpoint. Alerts show inside the app, and also as system
-notifications once you allow them.
-
-## Run it
+After editing `checkpoints.json` by hand:
 
 ```bash
-python3 -m http.server 8765 --directory checkpoint-alert
+python3 tools/build_site.py
 ```
 
-Open http://localhost:8765. To test without moving, add a location and the demo data to the URL:
-
-```
-http://localhost:8765/?lat=34.0522&lng=-118.2437&demo=1
-```
+---
 
 ## Adding checkpoints
 

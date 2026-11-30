@@ -1,16 +1,16 @@
 // Service worker: lets the app open offline, and lets alerts show as real
 // system notifications (required on Android, and on iPhone home-screen apps).
 
-const CACHE = 'checkpoint-alert-v1';
+const CACHE = 'checkpoint-tonight-map-v2';
 const SHELL = [
   './',
   'index.html',
   'styles.css',
   'app.js',
   'manifest.webmanifest',
-  'icons/icon.svg',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
+  '../icons/icon.svg',
+  '../icons/icon-192.png',
+  '../icons/icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {

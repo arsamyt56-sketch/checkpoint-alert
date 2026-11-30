@@ -2,7 +2,7 @@
 
 /* ---------- Config ---------- */
 
-const FEED_URL = 'checkpoints.json';   // swap for your backend URL later
+const FEED_URL = '../checkpoints.json';   // swap for your backend URL later
 const FEED_REFRESH_MS = 5 * 60 * 1000; // re-check the feed every 5 minutes
 const CLOSE_MILES = 1;                 // "checkpoint ahead" alert distance
 const SOON_HOURS = 12;                 // alert about checkpoints starting within this window
@@ -256,7 +256,7 @@ const placeLine = (c) => (c.city && !c.demo ? `${c.location}, ${c.city}` : c.loc
 function alertUser(title, body, tag, urgent = false) {
   showToast(title, body, urgent);
   if ('Notification' in window && Notification.permission === 'granted') {
-    const opts = { body, tag, icon: 'icons/icon-192.png', badge: 'icons/icon-192.png' };
+    const opts = { body, tag, icon: '../icons/icon-192.png', badge: '../icons/icon-192.png' };
     if (state.swReg) {
       state.swReg.showNotification(title, opts).catch(() => {});
     } else {

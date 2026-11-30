@@ -3,144 +3,255 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0e15">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Checkpoints">
-  <meta name="description" content="Checkpoint Tonight is a free app that shows DUI and sobriety checkpoints announced by police near you, with alerts before they start.">
+  <meta name="theme-color" content="#000000">
   <title>Checkpoint Tonight – DUI Checkpoints Near You, Announced by Police</title>
-  <link rel="canonical" href="https://arsamyt56-sketch.github.io/checkpoint-alert/">
+  <meta name="description" content="Checkpoint Tonight shows DUI and sobriety checkpoints that police have publicly announced near you, on a map, with alerts before they start. Free for iPhone. Updated twice a day.">
+  <link rel="canonical" href="https://checkpointtonight.com/">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Checkpoint Tonight">
   <meta property="og:title" content="Checkpoint Tonight – DUI checkpoints near you">
-  <meta property="og:description" content="See DUI and sobriety checkpoints announced by police near you, updated twice a day.">
-  <meta property="og:url" content="https://arsamyt56-sketch.github.io/checkpoint-alert/">
+  <meta property="og:description" content="See DUI and sobriety checkpoints announced by police near you. Updated twice a day from official announcements.">
+  <meta property="og:url" content="https://checkpointtonight.com/">
+  <meta property="og:image" content="https://checkpointtonight.com/img/app-home.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="site.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Checkpoint Tonight",
-    "alternateName": "Checkpoint Tonight: DUI Alerts",
-    "applicationCategory": "TravelApplication",
-    "operatingSystem": "iOS",
-    "description": "Checkpoint Tonight shows DUI and sobriety checkpoints that police have publicly announced near you, with alerts when one is announced in your area and when you get close to an active one. Every checkpoint links to its official announcement. Updated twice a day.",
-    "url": "https://arsamyt56-sketch.github.io/checkpoint-alert/",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Checkpoint Tonight",
+        "alternateName": "Checkpoint Tonight: DUI Alerts",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "iOS",
+        "description": "Checkpoint Tonight shows DUI and sobriety checkpoints that police have publicly announced near you, with alerts when one is announced in your area and when you get close to an active one. Every checkpoint links to its official announcement. Updated twice a day.",
+        "url": "https://checkpointtonight.com/",
+        "image": "https://checkpointtonight.com/img/app-home.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "Organization",
+        "name": "Checkpoint Tonight",
+        "url": "https://checkpointtonight.com/",
+        "logo": "https://checkpointtonight.com/icons/icon-512.png",
+        "email": "support@checkpointtonight.com"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is Checkpoint Tonight?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Checkpoint Tonight is a free iPhone app and website that shows DUI and sobriety checkpoints police have publicly announced. It alerts you when one is announced near you and again when you get close to an active one." } },
+          { "@type": "Question", "name": "Where does the checkpoint information come from?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Only from law-enforcement announcements by police departments, sheriffs, state police and highway patrols. Every checkpoint links to where it was announced. Checkpoint Tonight never posts police sightings reported by drivers." } },
+          { "@type": "Question", "name": "How often is the list updated?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Twice a day, every day. Police often announce checkpoints a few days ahead, and sometimes reveal the exact spot on the day." } },
+          { "@type": "Question", "name": "Does every state have DUI checkpoints?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Some states don't conduct sobriety checkpoints at all, and in others police announce the date and city but not the exact location. Checkpoint Tonight shows what has been announced." } },
+          { "@type": "Question", "name": "Does Checkpoint Tonight track my location?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Your location is used on your phone to find nearby checkpoints and is never sent to us. There's no account, no ads and no tracking." } },
+          { "@type": "Question", "name": "Is this meant to help people avoid the police?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. It only shows what police have already made public, as a reminder that checkpoints are out there. If you've been drinking, don't drive. The app's first suggestion is a ride home." } },
+          { "@type": "Question", "name": "Is Checkpoint Tonight free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The iPhone app and the website are free." } }
+        ]
+      }
+    ]
   }
   </script>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app">
-    <header class="top">
-      <div class="brand">
-        <img src="icons/icon.svg" alt="" class="logo" width="38" height="38">
-        <div>
-          <h1>Checkpoint Tonight</h1>
-          <p id="place" class="place">Finding your location…</p>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icons/icon.svg" alt="">Checkpoint Tonight</a>
+      <nav class="nav">
+        <a class="hide-sm" href="#checkpoints">Checkpoints</a>
+        <a class="hide-sm" href="#how">How it works</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
+        <a class="btn btn-small btn-secondary" href="map/">Live map</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <span class="eyebrow">Free for iPhone · Coming soon</span>
+          <h1>Know about DUI checkpoints before you head out.</h1>
+          <p class="lede">Checkpoint Tonight shows sobriety checkpoints that police have publicly announced near you, on a map, with an alert before they start.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#checkpoints">See announced checkpoints</a>
+            <a class="btn btn-secondary" href="map/">Open the live map</a>
+          </div>
+          <p class="small-print">Official announcements only. Updated twice a day.</p>
         </div>
-      </div>
-      <button id="settingsBtn" class="icon-btn" aria-label="Settings">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.5" fill="var(--panel)"/>
-          <line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.5" fill="var(--panel)"/>
-        </svg>
-      </button>
-    </header>
-
-    <div id="banner" class="banner" hidden>
-      <p id="bannerText"></p>
-      <button id="bannerBtn" type="button" hidden></button>
-    </div>
-
-    <div class="map-wrap">
-      <div id="map" aria-label="Map of checkpoints near you"></div>
-      <button id="recenter" class="map-btn" type="button" aria-label="Center on me">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/>
-          <line x1="12" y1="1.5" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22.5"/>
-          <line x1="1.5" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22.5" y2="12"/>
-        </svg>
-      </button>
-    </div>
-
-    <section class="list-section">
-      <div class="list-head">
-        <h2>Near you</h2>
-        <button id="radiusLabel" class="link-btn" type="button">within 5 mi</button>
-      </div>
-      <ul id="list" class="list"></ul>
-      <div id="empty" class="empty" hidden>
-        <p id="emptyTitle" class="empty-title"></p>
-        <p id="emptyBody" class="muted"></p>
-        <button id="emptyDemo" class="ghost" type="button" hidden>Show demo checkpoints</button>
+        <div class="phone">
+          <img src="img/app-home.png" width="598" height="1300" alt="Checkpoint Tonight on iPhone, showing one checkpoint coming up nearby on a map">
+        </div>
       </div>
     </section>
 
-    <aside class="ride">
-      <div>
-        <strong>Been drinking?</strong>
-        <span class="muted">Get a ride home instead.</span>
+    <div class="trust">
+      <div class="wrap">
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 3v6c0 5-3 9-7 11-4-2-7-6-7-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
+          Official police announcements only
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Updated twice a day
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          No account. No ads. No tracking.
+        </div>
       </div>
-      <div class="ride-links">
-        <a href="https://m.uber.com/ul/" target="_blank" rel="noopener">Uber</a>
-        <a href="https://ride.lyft.com/" target="_blank" rel="noopener">Lyft</a>
+    </div>
+
+    <section class="section" id="checkpoints">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Announced DUI checkpoints</h2>
+          <p>Every checkpoint below was announced by a law-enforcement agency. Times are local to each checkpoint.</p>
+        </div>
+        <!-- checkpoints:start (generated by tools/build_site.py, don't edit by hand) -->
+<div class="state"><h3>California</h3>
+<article class="cp"><div class="cp-top"><span class="tag">Sat Dec 12</span></div><h4>Somewhere in Garden Grove</h4><p class="meta">Garden Grove, CA · Garden Grove Police Department</p><p>Sat, Dec 12 · 8 PM – 3 AM PT</p><p class="note">DUI and license checkpoint. Exact spot not announced.</p><a href="https://orangecountytribune.com/2026/11/26/dui-cdl-checkpoint-dec-12-13/" rel="noopener nofollow">View announcement</a></article>
+</div>
+<div class="state"><h3>West Virginia</h3>
+<article class="cp"><div class="cp-top"><span class="tag">Thu Dec 3</span></div><h4>WV 95 at Kemper St</h4><p class="meta">Parkersburg, WV · West Virginia State Police</p><p>Thu, Dec 3 · 6 PM – midnight ET</p><p class="note">Backup spot: WV 47 at the State Police Parkersburg Detachment.</p><a href="https://www.wtap.com/2026/11/25/sobriety-checkpoint-planned-wood-county-dec-3/" rel="noopener nofollow">View announcement</a></article>
+<article class="cp"><div class="cp-top"><span class="tag">Fri Dec 4</span></div><h4>US 19 at Johnstown Rd</h4><p class="meta">Beckley, WV · West Virginia State Police</p><p>Fri, Dec 4 · 6 PM – midnight ET</p><p class="note">0.1 mi south of the Johnstown Rd intersection. Announced Nov 16, 2026.</p><a href="https://www.yahoo.com/news/articles/dui-checkpoint-held-part-raleigh-221924796.html" rel="noopener nofollow">View announcement</a></article>
+<article class="cp"><div class="cp-top"><span class="tag">Sat Dec 5</span></div><h4>WV 41 near Vaught St</h4><p class="meta">Summersville, WV · West Virginia State Police</p><p>Sat, Dec 5 · 6 PM – midnight ET</p><p class="note">Between Old Wilderness Rd and Vaught St.</p><a href="https://www.lootpress.com/west-virginia-state-police-to-conduct-dui-checkpoint-in-nicholas-county/" rel="noopener nofollow">View announcement</a></article>
+<article class="cp"><div class="cp-top"><span class="tag">Thu Dec 10</span></div><h4>US 250 north of WV 38</h4><p class="meta">Philippi, WV · West Virginia State Police, Philippi Detachment</p><p>Thu, Dec 10 · 6 PM – midnight ET</p><p class="note">1.4 mi north of WV 38. Backup spot: S. Main St at the Blue and Gray Expressway.</p><a href="https://www.wdtv.com/2026/11/23/dui-checkpoint-planned-barbour-county/" rel="noopener nofollow">View announcement</a></article>
+</div>
+<p class="updated">List updated Nov 30, 2026 at 01:23 UTC.</p>
+<!-- checkpoints:end -->
       </div>
-    </aside>
+    </section>
 
-    <p class="fine">
-      Only shows checkpoints publicly announced by law enforcement.
-      <span id="updated"></span>
-    </p>
-  </div>
-
-  <dialog id="settings" class="sheet">
-    <form method="dialog">
-      <h2>Settings</h2>
-      <label class="row">
-        <span>Alert me within</span>
-        <select id="radius">
-          <option value="1">1 mile</option>
-          <option value="3">3 miles</option>
-          <option value="5">5 miles</option>
-          <option value="10">10 miles</option>
-          <option value="25">25 miles</option>
-        </select>
-      </label>
-      <div class="row">
-        <span>
-          Notifications
-          <small id="notifHint" class="muted block"></small>
-        </span>
-        <button type="button" id="notifBtn" class="pill">Turn on</button>
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Police announce many checkpoints ahead of time so people know they're out there. We put those announcements where you'll actually see them.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3>Police announce</h3>
+            <p>Police departments, sheriffs and state police publish the date, time and often the location.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3>We check and map it</h3>
+            <p>Twice a day, new announcements are confirmed, mapped and linked to their source.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3>You get a heads-up</h3>
+            <p>The app alerts you when one is announced near you, and again when you get close.</p>
+          </div>
+        </div>
       </div>
-      <label class="row" id="wakeRow">
-        <span>
-          Keep screen on
-          <small class="muted block">Handy with your phone in a dash mount</small>
-        </span>
-        <input type="checkbox" id="wake" class="switch">
-      </label>
-      <label class="row">
-        <span>
-          Demo checkpoints
-          <small class="muted block">Adds fake checkpoints around you to try the alerts</small>
-        </span>
-        <input type="checkbox" id="demo" class="switch">
-      </label>
-      <button class="primary" value="close">Done</button>
-    </form>
-  </dialog>
+    </section>
 
-  <div id="toasts" class="toasts" aria-live="assertive"></div>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Built to be simple</h2>
+          <p>One screen. No sign-up. Open it and you know where things stand.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+            <h3>Your area at a glance</h3>
+            <p>"All clear" or "1 coming up", with a map of everything within your chosen distance.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+            <h3>Alerts that matter</h3>
+            <p>A notification when a checkpoint is announced nearby, and another when you're within a mile of an active one.</p>
+          </div>
+          <div class="card">
+            <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 3v6c0 5-3 9-7 11-4-2-7-6-7-11V5z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Only what police announced</h3>
+            <p>No rumors and no driver sightings. Every checkpoint links to its announcement.</p>
+          </div>
+          <div class="card">
+            <div class="icon green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.5-6h9L18 17M8 17v2M16 17v2"/><circle cx="8.5" cy="14" r="0.8"/><circle cx="15.5" cy="14" r="0.8"/></svg></div>
+            <h3>A ride home, one tap away</h3>
+            <p>Been drinking? The app puts a safe ride ahead of everything else.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="app.js"></script>
+    <section class="section">
+      <div class="wrap">
+        <div class="ride">
+          <div>
+            <h2>Been drinking? Don't drive.</h2>
+            <p class="muted">Get a safe ride home instead.</p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-green" href="https://m.uber.com/ul/" rel="noopener">Ride with Uber</a>
+            <a class="btn btn-secondary" href="https://ride.lyft.com/" rel="noopener">Ride with Lyft</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>What is Checkpoint Tonight?</summary>
+            <p>Checkpoint Tonight is a free iPhone app and website that shows DUI and sobriety checkpoints police have publicly announced. It alerts you when one is announced near you and again when you get close to an active one.</p>
+          </details>
+          <details>
+            <summary>Where does the checkpoint information come from?</summary>
+            <p>Only from law-enforcement announcements by police departments, sheriffs, state police and highway patrols. Every checkpoint links to where it was announced. Checkpoint Tonight never posts police sightings reported by drivers.</p>
+          </details>
+          <details>
+            <summary>How often is the list updated?</summary>
+            <p>Twice a day, every day. Police often announce checkpoints a few days ahead, and sometimes reveal the exact spot on the day.</p>
+          </details>
+          <details>
+            <summary>Does every state have DUI checkpoints?</summary>
+            <p>No. Some states don't conduct sobriety checkpoints at all, and in others police announce the date and city but not the exact location. Checkpoint Tonight shows what has been announced.</p>
+          </details>
+          <details>
+            <summary>Does Checkpoint Tonight track my location?</summary>
+            <p>No. Your location is used on your phone to find nearby checkpoints and is never sent to us. There's no account, no ads and no tracking.</p>
+          </details>
+          <details>
+            <summary>Is this meant to help people avoid the police?</summary>
+            <p>No. It only shows what police have already made public, as a reminder that checkpoints are out there. If you've been drinking, don't drive. The app's first suggestion is a ride home.</p>
+          </details>
+          <details>
+            <summary>Is Checkpoint Tonight free?</summary>
+            <p>Yes. The iPhone app and the website are free.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 Checkpoint Tonight. Shows only checkpoints announced by law enforcement. Always drive sober.</p>
+      <nav>
+        <a href="map/">Live map</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

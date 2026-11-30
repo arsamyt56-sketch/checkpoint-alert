@@ -1,0 +1,17 @@
+# Checkpoint Tonight
+
+> Checkpoint Tonight is a free iPhone app and website that shows DUI and sobriety checkpoints that US police have publicly announced, with alerts when one is announced near you and when you get close to an active one. Every checkpoint links to its official announcement. The list is updated twice a day.
+
+- Only law-enforcement announcements are listed (police departments, sheriffs, state police, highway patrols). Driver-reported police sightings are never included.
+- Each checkpoint has an agency, a date and time window (local time), a location, and a link to the announcement.
+- Some states don't conduct sobriety checkpoints; others announce only the date and city.
+- The app keeps your location on your phone. No account, no ads, no tracking.
+- The app encourages a safe ride home for anyone who has been drinking.
+
+## Pages
+
+- [Announced DUI checkpoints and FAQ](https://checkpointtonight.com/): the current list, grouped by state
+- [Live map](https://checkpointtonight.com/map/): checkpoints near your location in the browser
+- [Checkpoint data (JSON)](https://checkpointtonight.com/checkpoints.json): machine-readable list
+- [Support](https://checkpointtonight.com/support.html)
+- [Privacy policy](https://checkpointtonight.com/privacy.html)
