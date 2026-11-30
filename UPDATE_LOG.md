@@ -2,6 +2,9 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 01:20 UTC
+No changes. Searches (general, CA, PA/OH/KY/VA, Dec 5-12 dates) found only 2025 or earlier announcements. Nothing expired; no listed checkpoint starts within 2 days. Blocked: tn.gov (not resolvable), so Tennessee December PDF unchecked.
+
 ## 2026-11-30 01:14 UTC (manual fix)
 Restored wvsp-raleigh-2026-12-04. The 01:25 run removed it as "probably last year's", but the 2026 announcement (published Nov 16, 2026) says Friday, December 4, 2026. The 2025 checkpoint at the same spot was a separate event. Rule added: never remove an entry because its source can't be opened or because a similar checkpoint exists in another year.
 
