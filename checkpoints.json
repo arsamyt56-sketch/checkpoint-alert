@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:00:00Z",
+  "updated": "2026-11-30T01:10:14Z",
   "checkpoints": [
     {
       "id": "wvsp-wood-2026-12-03",
@@ -18,8 +18,8 @@
       "location": "US 19 (Eisenhower Dr), 0.1 mi south of Johnstown Rd",
       "city": "Beckley, WV",
       "agency": "West Virginia State Police",
-      "lat": 37.781160,
-      "lng": -81.167270,
+      "lat": 37.78116,
+      "lng": -81.16727,
       "start": "2026-12-04T18:00:00-05:00",
       "end": "2026-12-05T00:00:00-05:00",
       "source": "https://www.yahoo.com/news/articles/dui-checkpoint-held-part-raleigh-221924796.html"

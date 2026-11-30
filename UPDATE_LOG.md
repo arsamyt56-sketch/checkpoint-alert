@@ -2,6 +2,9 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 01:10 UTC
+No changes. Searched WV, PA, CA, GA/AL/KY/OH/VA and general terms; no new law-enforcement-confirmed checkpoints starting in the next 14 days beyond those listed. Nothing expired. No listed checkpoint starts within 2 days, so none were re-checked. Tennessee December PDF could not be fetched (tn.gov host blocked in this session).
+
 ## 2026-11-29 (first fill, by hand)
 Added:
 - wvsp-wood-2026-12-03: WV 95 at Kemper St, Parkersburg WV (https://www.wtap.com/2026/11/25/sobriety-checkpoint-planned-wood-county-dec-3/)
