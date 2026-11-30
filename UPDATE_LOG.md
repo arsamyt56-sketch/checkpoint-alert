@@ -2,6 +2,13 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 01:25 UTC
+Removed:
+- wvsp-raleigh-2026-12-04 (Beckley, WV): couldn't re-confirm it for 2026. Searches only show the same US 19 / Johnstown Rd checkpoint on Thursday Dec 4, 2025 (Dec 4, 2026 is a Friday), so the entry was probably last year's announcement.
+
+No new checkpoints added. Searches (general, CA, PA/OH/KY/VA/GA, WV) found only 2025 or earlier announcements. Skipped: nothing else was confirmable.
+Note: yahoo.com, lootpress.com and wtap.com are not reachable from this session, so the Nicholas County (Dec 5) entry's source couldn't be re-read. Its year is unverified; no contradicting evidence found, so it was kept. Tennessee December PDF not checked (tn.gov blocked earlier).
+
 ## 2026-11-30 01:10 UTC
 No changes. Searched WV, PA, CA, GA/AL/KY/OH/VA and general terms; no new law-enforcement-confirmed checkpoints starting in the next 14 days beyond those listed. Nothing expired. No listed checkpoint starts within 2 days, so none were re-checked. Tennessee December PDF could not be fetched (tn.gov host blocked in this session).
 
