@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:13:29Z",
+  "updated": "2026-11-30T01:14:15Z",
   "checkpoints": [
     {
       "id": "wvsp-wood-2026-12-03",
@@ -12,6 +12,18 @@
       "end": "2026-12-04T00:00:00-05:00",
       "note": "Backup location: WV Route 47 in front of the State Police Parkersburg Detachment.",
       "source": "https://www.wtap.com/2026/11/25/sobriety-checkpoint-planned-wood-county-dec-3/"
+    },
+    {
+      "id": "wvsp-raleigh-2026-12-04",
+      "location": "US 19 (Eisenhower Dr), 0.1 mi south of Johnstown Rd",
+      "city": "Beckley, WV",
+      "agency": "West Virginia State Police",
+      "lat": 37.78116,
+      "lng": -81.16727,
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-05T00:00:00-05:00",
+      "note": "Police run a checkpoint at this spot most Decembers. This is the 2026 one, announced Nov 16, 2026.",
+      "source": "https://www.yahoo.com/news/articles/dui-checkpoint-held-part-raleigh-221924796.html"
     },
     {
       "id": "wvsp-nicholas-2026-12-05",

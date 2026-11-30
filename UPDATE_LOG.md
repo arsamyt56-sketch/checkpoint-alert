@@ -2,6 +2,9 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 01:14 UTC (manual fix)
+Restored wvsp-raleigh-2026-12-04. The 01:25 run removed it as "probably last year's", but the 2026 announcement (published Nov 16, 2026) says Friday, December 4, 2026. The 2025 checkpoint at the same spot was a separate event. Rule added: never remove an entry because its source can't be opened or because a similar checkpoint exists in another year.
+
 ## 2026-11-30 01:25 UTC
 Removed:
 - wvsp-raleigh-2026-12-04 (Beckley, WV): couldn't re-confirm it for 2026. Searches only show the same US 19 / Johnstown Rd checkpoint on Thursday Dec 4, 2025 (Dec 4, 2026 is a Friday), so the entry was probably last year's announcement.
