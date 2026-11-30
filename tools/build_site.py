@@ -99,7 +99,7 @@ def render(checkpoints: list[dict], now: datetime) -> str:
         f'<ul class="state-counts">{rows}</ul>'
         f'<p class="muted">The next one starts {first:%a}, {first:%b} {first.day}. '
         'See exactly where and when, and get alerts, in the app.</p>'
-        '<a class="btn btn-primary" href="#pricing">Try it free for 3 days</a>'
+        '<a class="btn btn-primary" href="get/">Try it free for 3 days</a>'
         '</div>'
     )
 
