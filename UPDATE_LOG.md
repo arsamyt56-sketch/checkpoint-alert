@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 15:15 UTC
+No changes to the list. Nothing expired; no listed checkpoint starts within 2 days. Searches (general, WV, CA, state police, Dec 4-12 dates) found only 2023-2025 announcements.
+Skipped: Tennessee Highway Patrol's official Dec 2026 PDF (tn.gov/.../thp-checkpoints/2026/DECEMBER.pdf) lists many sobriety checkpoints (e.g. 12/4 Knox, Blount, Bradley, Franklin, Davidson, Robertson, Hawkins, Pickett, Cannon, Cumberland, Smith, Hickman, Bedford; 12/5 McMinn, Obion; 12/8 DeKalb; 12/11 Anderson, Knox, Rutherford, Cocke, Sullivan, Putnam, Bedford, Marshall, Giles, Carroll) but gives dates and places only, no start/end times, so none added (no guessing). Needs a source with times, or a decision to use a default window.
+
 ## 2026-11-30 01:30 UTC
 No changes. Searches (general, CA, Dec 4-12 dates, this-week) found only 2025 or older announcements; Harford County MD Dec 12 hit was from 2015. Nothing expired; no listed checkpoint starts within 2 days. Blocked: tn.gov (403) so Tennessee December PDF unchecked; an aol.com link 404'd.
 
