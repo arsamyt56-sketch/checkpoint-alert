@@ -2,6 +2,9 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-11-30 01:30 UTC
+No changes. Searches (general, CA, Dec 4-12 dates, this-week) found only 2025 or older announcements; Harford County MD Dec 12 hit was from 2015. Nothing expired; no listed checkpoint starts within 2 days. Blocked: tn.gov (403) so Tennessee December PDF unchecked; an aol.com link 404'd.
+
 ## 2026-11-30 01:20 UTC
 No changes. Searches (general, CA, PA/OH/KY/VA, Dec 5-12 dates) found only 2025 or earlier announcements. Nothing expired; no listed checkpoint starts within 2 days. Blocked: tn.gov (not resolvable), so Tennessee December PDF unchecked.
 
