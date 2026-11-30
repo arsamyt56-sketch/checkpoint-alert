@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Writes the announced-checkpoint list into index.html and refreshes sitemap.xml.
+"""Writes this week's checkpoint counts into index.html and refreshes sitemap.xml.
 
 Run from the repository root after changing checkpoints.json:
     python3 tools/build_site.py
 
-The list is plain HTML (not JavaScript), so search engines and AI assistants can read it.
+It's plain HTML (not JavaScript), so search engines and AI assistants can read it.
+Only counts by state are published; locations and times stay in the paid app.
 """
 from __future__ import annotations
 
@@ -71,45 +72,36 @@ def state_of(cp: dict) -> str:
 
 
 def render(checkpoints: list[dict], now: datetime) -> str:
+    """A teaser: how many checkpoints are announced and in which states, but not where or when.
+    The details are what subscribers pay for, so they stay in the app."""
     upcoming = []
     for cp in checkpoints:
         start = datetime.fromisoformat(cp["start"])
         end = datetime.fromisoformat(cp["end"])
         if end <= now or start - now > timedelta(days=SHOW_DAYS):
             continue
-        upcoming.append((start, end, cp))
+        upcoming.append((start, cp))
     if not upcoming:
         return ('<div class="empty">No checkpoints are announced for the next two weeks yet. '
                 'Police usually announce them a few days ahead.</div>')
 
-    upcoming.sort(key=lambda item: (state_of(item[2]), item[0]))
-    blocks, current = [], None
-    for start, end, cp in upcoming:
-        state = state_of(cp)
-        if state != current:
-            if current is not None:
-                blocks.append("</div>")
-            blocks.append(f'<div class="state"><h3>{html.escape(state)}</h3>')
-            current = state
-        active = start <= now < end
-        tag = "Happening now" if active else f"{start:%a} {start:%b} {start.day}"
-        tag_class = "tag soon" if active or start - now < timedelta(hours=24) else "tag"
-        meta = " · ".join(html.escape(x) for x in (cp.get("city"), cp.get("agency")) if x)
-        note = cp.get("note")
-        source = cp.get("source")
-        parts = [
-            '<article class="cp">',
-            f'<div class="cp-top"><span class="{tag_class}">{html.escape(tag)}</span></div>',
-            f'<h4>{html.escape(cp["location"])}</h4>',
-            f'<p class="meta">{meta}</p>' if meta else "",
-            f'<p>{html.escape(when(start, end))}</p>',
-            f'<p class="note">{html.escape(note)}</p>' if note else "",
-            f'<a href="{html.escape(source)}" rel="noopener nofollow">View announcement</a>' if source else "",
-            "</article>",
-        ]
-        blocks.append("".join(p for p in parts if p))
-    blocks.append("</div>")
-    return "\n".join(blocks)
+    counts: dict[str, int] = {}
+    for _, cp in upcoming:
+        counts[state_of(cp)] = counts.get(state_of(cp), 0) + 1
+    rows = "".join(f'<li><span>{html.escape(state)}</span><strong>{n}</strong></li>'
+                   for state, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])))
+    first = min(start for start, _ in upcoming)
+    total = len(upcoming)
+    noun = "checkpoint" if total == 1 else "checkpoints"
+    return (
+        '<div class="teaser">'
+        f'<p class="teaser-count"><strong>{total}</strong> {noun} announced for the next two weeks</p>'
+        f'<ul class="state-counts">{rows}</ul>'
+        f'<p class="muted">The next one starts {first:%a}, {first:%b} {first.day}. '
+        'See exactly where and when, and get alerts, in the app.</p>'
+        '<a class="btn btn-primary" href="#pricing">Try it free for 3 days</a>'
+        '</div>'
+    )
 
 
 def main() -> None:
@@ -131,7 +123,7 @@ def main() -> None:
     index.write_text(page)
 
     lastmod = updated_dt.date().isoformat()
-    urls = [("/", "daily", "1.0"), ("/map/", "daily", "0.8"), ("/support.html", "monthly", "0.3"),
+    urls = [("/", "daily", "1.0"), ("/support.html", "monthly", "0.3"),
             ("/privacy.html", "yearly", "0.2")]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -140,8 +132,8 @@ def main() -> None:
                        f"<changefreq>{freq}</changefreq><priority>{priority}</priority></url>")
     sitemap.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sitemap) + "\n")
-    shown = listing.count('class="cp"')
-    print(f"index.html: {shown} checkpoint(s) listed · sitemap.xml lastmod {lastmod}")
+    shown = sum(int(n) for n in re.findall(r"<strong>(\d+)</strong></li>", listing))
+    print(f"index.html: teaser shows {shown} checkpoint(s) · sitemap.xml lastmod {lastmod}")
 
 
 if __name__ == "__main__":

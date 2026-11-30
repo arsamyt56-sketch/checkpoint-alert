@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /checkpoints.json
+Disallow: /UPDATE_LOG.md
+Disallow: /README.md
+Disallow: /tools/
 
 Sitemap: https://checkpointtonight.com/sitemap.xml

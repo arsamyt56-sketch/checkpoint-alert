@@ -190,3 +190,23 @@ p { margin: 0; }
 .page h2 { font-size: 24px; margin-top: var(--m); }
 .page p, .page li { color: var(--muted); }
 .page ul { margin: 0; padding-left: var(--m); display: grid; gap: var(--s); }
+
+/* This-week teaser (counts only; details are in the app) */
+.teaser { background: var(--surface); border-radius: var(--radius); padding: var(--m); display: grid; gap: var(--m); justify-items: start; }
+@media (min-width: 900px) { .teaser { padding: var(--l); } }
+.teaser-count { font-size: clamp(22px, 2.6vw, 28px); font-weight: 650; }
+.teaser-count strong { color: var(--amber); font-size: 1.4em; margin-right: 4px; }
+.state-counts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s); width: 100%; max-width: 520px; }
+.state-counts li { display: flex; justify-content: space-between; gap: var(--m); padding: var(--s) 0; border-bottom: 1px solid var(--line); }
+.state-counts strong { font-variant-numeric: tabular-nums; }
+
+/* Pricing */
+.price-card { background: var(--surface); border-radius: var(--radius); padding: var(--l) var(--m); display: grid; gap: var(--s); max-width: 520px; }
+@media (min-width: 720px) { .price-card { padding: var(--l); } }
+.price { display: flex; align-items: baseline; gap: var(--s); }
+.price .amount { font-size: 56px; font-weight: 700; letter-spacing: -0.03em; }
+.price .per { color: var(--muted); font-size: 20px; }
+.checks { list-style: none; margin: var(--m) 0; padding: 0; display: grid; gap: var(--s); }
+.checks li { display: flex; gap: var(--s); }
+.checks li::before { content: "✓"; color: var(--amber); font-weight: 700; }
+.btn-wide { width: 100%; }
