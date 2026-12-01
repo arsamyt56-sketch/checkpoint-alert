@@ -2,6 +2,13 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-01 15:30 UTC
+Added:
+- hbpd-2026-12-11: Huntington Beach CA, undisclosed, 6 pm-2 am (https://orangecountytribune.com/2026/11/30/dui-cdl-checkpoint-by-hbpd/; news site attributes it to HBPD but doesn't quote a release; HBPD/city page had no notice).
+Updated/removed: none. Nothing expired.
+Skipped: THP Dec list (WVLT, no times; tn.gov PDF unreadable); Monongalia WV Dec 11 (aggregator only); other searches (WV, PA, OH, GA/AL/SC/FL) found only 2025 or older items.
+Blocked: none new (tn.gov PDF binary unreadable).
+
 ## 2026-11-30 21:30 UTC
 Added:
 - thp-robertson-2026-12-04: US 31W at New Hall Rd, White House TN, 9-11 pm CT (https://mainstreetmediatn.com/articles/gallatinnews/thp-plans-sobriety-checkpoint-near-robertson-sumner-line/). Coordinates = north end of New Hall Rd (Overpass unreachable; approximate).
