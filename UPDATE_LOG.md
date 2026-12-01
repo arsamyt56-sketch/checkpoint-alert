@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-01 21:15 UTC
+No changes to the list. Nothing expired; wvsp-wood (Dec 3) is the next start and no newer details found. Searches (general, WV/PA/OH, CA, TN/KY/GA/VA) returned only 2025 or older announcements; opened WBOY/Yahoo items were all 2025.
+Skipped: THP Dec 2026 PDF (tn.gov, readable this time via pdftotext) lists sobriety checkpoints Dec 4 (Knox, Blount, Bradley, Franklin, Davidson, Hawkins), Dec 5 McMinn, Dec 11 (Anderson, Knox, Rutherford, Cocke, Sullivan) but gives no times, so none added. Robertson Dec 4 already listed.
+Blocked: none.
+
 ## 2026-12-01 15:30 UTC
 Added:
 - hbpd-2026-12-11: Huntington Beach CA, undisclosed, 6 pm-2 am (https://orangecountytribune.com/2026/11/30/dui-cdl-checkpoint-by-hbpd/; news site attributes it to HBPD but doesn't quote a release; HBPD/city page had no notice).
