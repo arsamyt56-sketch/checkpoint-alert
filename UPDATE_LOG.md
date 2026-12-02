@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-02 15:15 UTC
+No changes to the list. Nothing expired; wvsp-wood (Dec 3) is next, no newer details found. Four searches (general, state police, CA, WV) returned only 2024/2025 or earlier-2026 items; opened WOAY McDowell Dec 4 (2024) and WBOY Preston/Barbour (2025), both old, so skipped.
+Blocked: none.
+
 ## 2026-12-01 21:15 UTC
 No changes to the list. Nothing expired; wvsp-wood (Dec 3) is the next start and no newer details found. Searches (general, WV/PA/OH, CA, TN/KY/GA/VA) returned only 2025 or older announcements; opened WBOY/Yahoo items were all 2025.
 Skipped: THP Dec 2026 PDF (tn.gov, readable this time via pdftotext) lists sobriety checkpoints Dec 4 (Knox, Blount, Bradley, Franklin, Davidson, Hawkins), Dec 5 McMinn, Dec 11 (Anderson, Knox, Rutherford, Cocke, Sullivan) but gives no times, so none added. Robertson Dec 4 already listed.
