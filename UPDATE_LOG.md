@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-03 21:15 UTC
+No changes to the list. Nothing expired (wvsp-wood ends 00:00 tonight; keep until >1 day past). Searches (general, Dec 4/5, WV, CA Dec 11-12, PA/OH) found nothing new for 2026: opened WBOY Preston/Barbour (Nov 2025) and Barbour (Aug 2025), both old; Modesto and NE Ohio AOL pages 404. No updates found for Dec 4-5 entries.
+Blocked: none.
+
 ## 2026-12-03 15:20 UTC
 No changes to the list. Nothing expired; reopened WTAP wvsp-wood (Dec 3) - details unchanged, no cancellation. Searches (general, Dec 4/5, CA Dec 11-12, WV) found nothing new: opened Temecula Dec 4 (it is from 2020), South Dakota HP December list (14 counties, no dates/times/locations, so none added).
 Blocked: lapdonline.org (403).
