@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-03 15:20 UTC
+No changes to the list. Nothing expired; reopened WTAP wvsp-wood (Dec 3) - details unchanged, no cancellation. Searches (general, Dec 4/5, CA Dec 11-12, WV) found nothing new: opened Temecula Dec 4 (it is from 2020), South Dakota HP December list (14 counties, no dates/times/locations, so none added).
+Blocked: lapdonline.org (403).
+
 ## 2026-12-02 21:15 UTC
 No changes to the list. Nothing expired; wvsp-wood (Dec 3) is next, no newer details found. Searches (general, Dec 4, CA Dec 11-12, WV, Wood County) returned only 2021-2025 items; opened SLO PD Dec 11 notice, it is from 2021, so skipped.
 Blocked: none.
