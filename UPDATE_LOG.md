@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-04 15:15 UTC
+No changes to the list. Nothing expired (wvsp-wood ended 05:00 UTC today; keep until >1 day past). Searches (general, Dec 4/5, WV, CA Dec 11-12, PA/OH/KY/VA/GA) found nothing new for 2026: opened WBOY Preston/Barbour page (Nov 2025), old. No updates found for Dec 4-5 entries.
+Blocked: tn.gov THP December 2026 PDF (403); search summary suggests THP has Dec 11 checkpoints but unconfirmed, so none added.
+
 ## 2026-12-03 21:15 UTC
 No changes to the list. Nothing expired (wvsp-wood ends 00:00 tonight; keep until >1 day past). Searches (general, Dec 4/5, WV, CA Dec 11-12, PA/OH) found nothing new for 2026: opened WBOY Preston/Barbour (Nov 2025) and Barbour (Aug 2025), both old; Modesto and NE Ohio AOL pages 404. No updates found for Dec 4-5 entries.
 Blocked: none.
