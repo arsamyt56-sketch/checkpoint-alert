@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-05 21:20 UTC
+No list changes. Nothing expired. Searches (general Dec 2026, state police Dec 11, tonight Dec 5, CA Dec 12) found only 2025 or earlier items.
+Skipped: THP December 2026 PDF (now opens, official, 2026) lists sobriety checkpoints Dec 5 (McMinn, Obion), Dec 8 (DeKalb), Dec 11 (Anderson, Knox, Rutherford, Cocke, Sullivan, Putnam, Bedford, Marshall, Giles, Carroll) and Dec 18-19, but it has no start/end times, so none added (rule 4). South Dakota HP December list: no dates/locations, skipped.
+Blocked: none.
+
 ## 2026-12-05 15:20 UTC
 Removed: wvsp-wood-2026-12-03 (ended >1 day ago). Added/updated: none. Searches (general, state police, Dec 5/11/12/18, WV, CA, PA/OH/KY/GA/VA) found nothing new for 2026: opened WBOY Preston/Barbour (2025), WBOY Barbour/Marion (2025), Nicholas Co. (2025), SD Highway Patrol (14 counties, no dates/locations, skipped). No updates for Dec 5 entries.
 Blocked: tn.gov THP December 2026 PDF (503); search summary mentions THP Dec 8/11 checkpoints but unconfirmed, so none added.
