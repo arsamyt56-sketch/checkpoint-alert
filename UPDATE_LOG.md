@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-05 15:20 UTC
+Removed: wvsp-wood-2026-12-03 (ended >1 day ago). Added/updated: none. Searches (general, state police, Dec 5/11/12/18, WV, CA, PA/OH/KY/GA/VA) found nothing new for 2026: opened WBOY Preston/Barbour (2025), WBOY Barbour/Marion (2025), Nicholas Co. (2025), SD Highway Patrol (14 counties, no dates/locations, skipped). No updates for Dec 5 entries.
+Blocked: tn.gov THP December 2026 PDF (503); search summary mentions THP Dec 8/11 checkpoints but unconfirmed, so none added.
+
 ## 2026-12-04 21:15 UTC
 No changes to the list. Nothing expired (wvsp-wood ended 05:00 UTC today; keep until >1 day past). Searches (general, Dec 4/11/12, WV, CA, PA/OH/KY/GA) found nothing new for 2026: opened WBOY Preston/Barbour page (Nov 2025), old. No updates found for Dec 4-5 entries.
 Blocked: tn.gov THP December 2026 PDF (403); search summary shows THP Dec 11 checkpoints but unconfirmed, so none added.

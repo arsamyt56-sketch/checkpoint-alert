@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T15:20:00Z",
+  "updated": "2026-12-05T15:20:00Z",
   "checkpoints": [
-    {
-      "id": "wvsp-wood-2026-12-03",
-      "location": "WV 95 at Kemper St",
-      "city": "Parkersburg, WV",
-      "agency": "West Virginia State Police",
-      "lat": 39.246592,
-      "lng": -81.577298,
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-04T00:00:00-05:00",
-      "note": "Backup spot: WV 47 at the State Police Parkersburg Detachment.",
-      "source": "https://www.wtap.com/2026/11/25/sobriety-checkpoint-planned-wood-county-dec-3/"
-    },
     {
       "id": "wvsp-raleigh-2026-12-04",
       "location": "US 19 at Johnstown Rd",
