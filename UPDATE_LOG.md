@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-07 21:15 UTC
+No list changes. Nothing expired. Searches (general Dec 2026, Dec 11, tonight Dec 8, Dec 12) found only 2025 or earlier items. Opened SD Highway Patrol (Nov 2026; counties only, no dates/times, skipped); THP December 2026 PDF opens but text unreadable here (no times previously, skipped). No updates found for existing entries.
+Blocked: none.
+
 ## 2026-12-07 15:25 UTC
 Removed: wvsp-nicholas-2026-12-05, mppd-2026-12-05 (ended >1 day ago). Added/updated: none. Searches (general Dec 2026, Dec 11, tonight Dec 7, WV, Fresno, Dec 12 sheriff) found only 2025 or earlier items. Opened WBOY Preston/Barbour (2025), WBOY Barbour (Aug 2025). Skipped: Fresno PD DUI operation Dec 12, 2026 (GV Wire, Nov 30 2026) has no time or location; THP Dec 11 and SD Highway Patrol lists have no times.
 Blocked: tn.gov THP December 2026 PDF (403); jaxsheriff.org checkpoints index (404).
