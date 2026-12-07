@@ -1,31 +1,6 @@
 {
-  "updated": "2026-12-06T21:15:00Z",
+  "updated": "2026-12-07T15:25:00Z",
   "checkpoints": [
-    {
-      "id": "wvsp-nicholas-2026-12-05",
-      "location": "WV 41 near Vaught St",
-      "city": "Summersville, WV",
-      "agency": "West Virginia State Police",
-      "lat": 38.275263,
-      "lng": -80.850012,
-      "start": "2026-12-05T18:00:00-05:00",
-      "end": "2026-12-06T00:00:00-05:00",
-      "source": "https://www.lootpress.com/west-virginia-state-police-to-conduct-dui-checkpoint-in-nicholas-county/",
-      "note": "Between Old Wilderness Rd and Vaught St."
-    },
-    {
-      "id": "mppd-2026-12-05",
-      "location": "Somewhere in Monterey Park",
-      "city": "Monterey Park, CA",
-      "agency": "Monterey Park Police Department",
-      "lat": 34.051522,
-      "lng": -118.129807,
-      "exact": false,
-      "start": "2026-12-05T18:00:00-08:00",
-      "end": "2026-12-06T02:00:00-08:00",
-      "note": "DUI checkpoint. Exact spot not announced.",
-      "source": "https://gsmglobalnews.com/article/d20261130-mail-montereydui2.html"
-    },
     {
       "id": "wvsp-barbour-2026-12-10",
       "location": "US 250 north of WV 38",
