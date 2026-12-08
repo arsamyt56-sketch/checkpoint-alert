@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-08 21:15 UTC
+No list changes. Nothing expired. Searches (general Dec 2026, Dec 11, tonight Dec 8, Dec 12, WV) found only 2025 or earlier items; opened Newport Beach Patch (2020) and WBOY via Yahoo (Nov 2025), both old, skipped. No updates found for existing entries.
+Blocked: none.
+
 ## 2026-12-08 15:20 UTC
 No list changes. Nothing expired. Searches (general Dec 2026, Dec 11, tonight Dec 8, CA Dec 12, WV, Dec 18, PA/OH/KY/GA) found only 2025 or earlier items. Opened Nashville MNPD Dec 18 notice (published Dec 2024, skipped). Search shows THP Dec 18 checkpoints but PDF has no usable times; skipped. No updates found for existing entries.
 Blocked: tn.gov THP December 2026 PDF (403).
