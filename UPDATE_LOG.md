@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-09 21:25 UTC
+Added: wvsp-mercer-2026-12-17 (WVSP Princeton, WVVA Dec 8 2026); route only, so marked exact:false at Oakvale center. No removals or updates.
+Skipped: Livermore PD Dec 11 (page blocked 403, only search snippet); SD Highway Patrol (no dates/times); THP Dec 2026 PDF blocked (403).
+Blocked: tn.gov THP PDF (403), livermoreca.gov (403).
+
 ## 2026-12-09 15:30 UTC
 Added: dublin-ps-2026-12-11 (Dublin PS, Patch Dec 8 2026); fpd-2026-12-11 (Fullerton PD, New Santa Ana Dec 7 2026). Both undisclosed spots, city center. No removals or updates.
 Skipped: Moreno Valley Sheriff Dec 11 (only gsmglobalnews aggregator, no agency/major outlet confirmation); Fountain Valley PD Dec 12 (no end time given); West Monroe LA Dec 11-12 (page blocked); Concord/Beverly Hills/PA Rt 6 (already past); SD Highway Patrol (no dates/times).

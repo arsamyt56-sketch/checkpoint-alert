@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:30:00Z",
+  "updated": "2026-12-09T21:25:00Z",
   "checkpoints": [
     {
       "id": "wvsp-barbour-2026-12-10",
@@ -64,6 +64,19 @@
       "end": "2026-12-13T03:00:00-08:00",
       "note": "DUI and license checkpoint. Exact spot not announced.",
       "source": "https://orangecountytribune.com/2026/11/26/dui-cdl-checkpoint-dec-12-13/"
+    },
+    {
+      "id": "wvsp-mercer-2026-12-17",
+      "location": "WV 104 (Oakvale Rd)",
+      "city": "Oakvale, WV",
+      "agency": "West Virginia State Police, Princeton Detachment",
+      "lat": 37.334287,
+      "lng": -80.962584,
+      "exact": false,
+      "start": "2026-12-17T18:00:00-05:00",
+      "end": "2026-12-18T00:00:00-05:00",
+      "note": "Somewhere along WV 104 in Mercer County; exact spot not announced. Alternates: WV 20, US 460, Old Oakvale Rd.",
+      "source": "https://www.wvva.com/2026/12/08/state-police-announce-dui-checkpoint-mercer-county/"
     }
   ]
 }
