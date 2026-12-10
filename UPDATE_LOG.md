@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-10 15:20 UTC
+No list changes. Nothing expired (earliest end is Dec 11 05:00 UTC). No updates found for existing entries. Searches (general Dec 2026, tonight Dec 10, Dec 11, Dec 12, Dec 17-19, WV, PA/VA/KY/DE, NM) found only 2021/2025 or undated items. Opened: San Luis Obispo Dec 11 (2021, skipped); Bakersfield Dec 18 (no year, skipped); Lincoln CA (Aug 2025); WBOY (Nov 2025).
+Skipped: THP December 2026 PDF now readable, lists Dec 11/18/19 sobriety locations but has no times, so not added; NM State Police December 2026 notice not found.
+Blocked: carlsbadca.gov (403).
+
 ## 2026-12-09 21:25 UTC
 Added: wvsp-mercer-2026-12-17 (WVSP Princeton, WVVA Dec 8 2026); route only, so marked exact:false at Oakvale center. No removals or updates.
 Skipped: Livermore PD Dec 11 (page blocked 403, only search snippet); SD Highway Patrol (no dates/times); THP Dec 2026 PDF blocked (403).
