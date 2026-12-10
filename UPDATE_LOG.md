@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-10 21:15 UTC
+No list changes. Nothing expired. Searches (general Dec 2026, Dec 12, Dec 18-19, tonight Dec 11, WV) found only 2025 or undated items. No updates found for existing entries.
+Skipped: THP December 2026 PDF read locally; lists Dec 11/18/19 sobriety locations but no times, so not added. SD Highway Patrol Dec 2026 (14 counties, no dates/times).
+Blocked: none.
+
 ## 2026-12-10 15:20 UTC
 No list changes. Nothing expired (earliest end is Dec 11 05:00 UTC). No updates found for existing entries. Searches (general Dec 2026, tonight Dec 10, Dec 11, Dec 12, Dec 17-19, WV, PA/VA/KY/DE, NM) found only 2021/2025 or undated items. Opened: San Luis Obispo Dec 11 (2021, skipped); Bakersfield Dec 18 (no year, skipped); Lincoln CA (Aug 2025); WBOY (Nov 2025).
 Skipped: THP December 2026 PDF now readable, lists Dec 11/18/19 sobriety locations but has no times, so not added; NM State Police December 2026 notice not found.
