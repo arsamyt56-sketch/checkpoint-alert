@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-11 21:15 UTC
+No list changes. Nothing removed (wvsp-barbour-2026-12-10 ended 16h ago). Searches (general Dec 2026, tonight Dec 11, Dec 12, Dec 18-19, WV, PA/OH/KY/VA, Garden Grove) found only 2025 or undated items. No updates found for existing entries.
+Skipped: Austin PD DWI initiative Dec 12-Jan 1 (opened; no specific checkpoint dates/times/locations); THP Dec 2026 PDF (blocked 403; earlier copy had no times); SD Highway Patrol (no dates/times).
+Blocked: tn.gov THP PDF (403).
+
 ## 2026-12-11 15:15 UTC
 No list changes. Nothing removed (wvsp-barbour-2026-12-10 ended Dec 11 05:00 UTC, under 1 day ago). Searches (tonight Dec 11, Dec 12, Dec 18-19, general Dec 2026, WV) found only 2025 items. Opened: Fullerton Dec 19 (2025, skipped); SD Highway Patrol (no dates/times, skipped). No updates found for existing entries.
 Blocked: none.
