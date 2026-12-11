@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-11 15:15 UTC
+No list changes. Nothing removed (wvsp-barbour-2026-12-10 ended Dec 11 05:00 UTC, under 1 day ago). Searches (tonight Dec 11, Dec 12, Dec 18-19, general Dec 2026, WV) found only 2025 items. Opened: Fullerton Dec 19 (2025, skipped); SD Highway Patrol (no dates/times, skipped). No updates found for existing entries.
+Blocked: none.
+
 ## 2026-12-10 21:15 UTC
 No list changes. Nothing expired. Searches (general Dec 2026, Dec 12, Dec 18-19, tonight Dec 11, WV) found only 2025 or undated items. No updates found for existing entries.
 Skipped: THP December 2026 PDF read locally; lists Dec 11/18/19 sobriety locations but no times, so not added. SD Highway Patrol Dec 2026 (14 counties, no dates/times).
