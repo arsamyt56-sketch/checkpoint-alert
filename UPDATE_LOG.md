@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-12 21:14 UTC
+No list changes. Nothing removed (hbpd/dublin/fpd ended under 1 day ago). No new details found for ggpd-2026-12-12 (search only returned other years).
+Skipped: Fresno PD Dec 12-13 (gvwire, Dec 10 2026: overnight DUI patrols, not a checkpoint); Bakersfield PD Dec 18 (turnto23 page undated, year unclear); Austin DWI initiative and SD Highway Patrol (no specific dates/locations); THP Dec 2026 PDF (blocked); Franklin Co. OH sheriff, SFPD, Santa Monica, Garden Grove city news pages (no new Dec 2026 checkpoints in range).
+Blocked: tn.gov THP PDF (403).
+
 ## 2026-12-12 15:30 UTC
 Added: sfpd-2026-12-19 (SFPD Traffic Unit, sanfranciscopolice.org, posted Dec 11 2026); spot not announced, so exact:false at city center.
 Removed: wvsp-barbour-2026-12-10 (ended over 1 day ago).
