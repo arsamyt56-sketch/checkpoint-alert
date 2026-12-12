@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-09T21:25:00Z",
+  "updated": "2026-12-12T15:30:00Z",
   "checkpoints": [
-    {
-      "id": "wvsp-barbour-2026-12-10",
-      "location": "US 250 north of WV 38",
-      "city": "Philippi, WV",
-      "agency": "West Virginia State Police, Philippi Detachment",
-      "lat": 39.138539,
-      "lng": -80.025617,
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-11T00:00:00-05:00",
-      "note": "1.4 mi north of WV 38. Backup spot: S. Main St at the Blue and Gray Expressway.",
-      "source": "https://www.wdtv.com/2026/11/23/dui-checkpoint-planned-barbour-county/"
-    },
     {
       "id": "hbpd-2026-12-11",
       "location": "Somewhere in Huntington Beach",
@@ -77,6 +65,19 @@
       "end": "2026-12-18T00:00:00-05:00",
       "note": "Somewhere along WV 104 in Mercer County; exact spot not announced. Alternates: WV 20, US 460, Old Oakvale Rd.",
       "source": "https://www.wvva.com/2026/12/08/state-police-announce-dui-checkpoint-mercer-county/"
+    },
+    {
+      "id": "sfpd-2026-12-19",
+      "location": "Somewhere in San Francisco",
+      "city": "San Francisco, CA",
+      "agency": "San Francisco Police Department, Traffic Unit",
+      "lat": 37.787936,
+      "lng": -122.40752,
+      "exact": false,
+      "start": "2026-12-19T19:00:00-08:00",
+      "end": "2026-12-20T03:00:00-08:00",
+      "note": "DUI checkpoint operation. Exact spot not announced.",
+      "source": "https://www.sanfranciscopolice.org/news/sfpd-conduct-dui-checkpoint-operation-saturday-december-19"
     }
   ]
 }

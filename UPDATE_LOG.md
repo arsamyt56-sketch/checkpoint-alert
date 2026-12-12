@@ -2,6 +2,12 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-12 15:30 UTC
+Added: sfpd-2026-12-19 (SFPD Traffic Unit, sanfranciscopolice.org, posted Dec 11 2026); spot not announced, so exact:false at city center.
+Removed: wvsp-barbour-2026-12-10 (ended over 1 day ago).
+Skipped: Capitola PD Dec 12 (only NewsBreak aggregator, no agency page found); Shreveport PD Dec 11-12 (already over); Austin DWI initiative and SD Highway Patrol (no specific dates/times); Bakersfield CHP Dec 17 (search snippet only); PennDOT/PSP pages (no details or 2025).
+Blocked: tn.gov THP PDF (503, then 403).
+
 ## 2026-12-11 21:15 UTC
 No list changes. Nothing removed (wvsp-barbour-2026-12-10 ended 16h ago). Searches (general Dec 2026, tonight Dec 11, Dec 12, Dec 18-19, WV, PA/OH/KY/VA, Garden Grove) found only 2025 or undated items. No updates found for existing entries.
 Skipped: Austin PD DWI initiative Dec 12-Jan 1 (opened; no specific checkpoint dates/times/locations); THP Dec 2026 PDF (blocked 403; earlier copy had no times); SD Highway Patrol (no dates/times).
