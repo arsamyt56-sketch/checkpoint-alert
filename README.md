@@ -48,9 +48,12 @@ The app reads `checkpoints.json`. Add one entry for each announced checkpoint:
 - `start` and `end` are ISO times with a time-zone offset.
 - `source` should link to the announcement: the police post, or a news story that reports it.
 - `note` (optional) is shown on the card. Use it for things like backup locations.
-- `"exact": false` (optional) marks announcements that only name the city ("undisclosed location").
-  Put the pin at the city center. The app then says "exact spot not announced" and doesn't send
-  "checkpoint ahead" alerts for that checkpoint.
+- `"exact": false` (optional) marks a pin that isn't on the real spot, and stops "checkpoint ahead"
+  alerts for it. Two cases:
+  - Police kept the spot secret ("undisclosed location"): pin at the city center and set `location` to
+    "Somewhere in <City>". The app says "Exact spot not announced".
+  - Police named the spot but it couldn't be mapped (mile markers, landmarks): pin at the city or county
+    center, keep the announced spot in `location`/`note`. The app says "Map pin is approximate".
 - `"time": false` (optional) marks announcements that give the date and place but no hours (for example
   the Tennessee Highway Patrol's monthly list). Set `start` to midnight and `end` to 6 AM the next
   morning, local time, and say so in `note`. The app shows "time not announced" and never shows it
