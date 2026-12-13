@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-13 13:05 UTC
+No list changes. Nothing removed; no updates to entries starting within 2 days (none do; next is wvsp-mercer-2026-12-17). THP Dec PDF unchanged since last run.
+Searched all state groups; opened OSHP bulletin (May 2026), KSP Post 6 (July 2026, no dates): not in range. Skipped: Austin DWI initiative and Fresno patrols (not checkpoints); Bakersfield Dec 18 (undated page); other hits 2025 or earlier.
+Blocked: none. Needs review: none. States with checkpoints in next 14 days: 3 (CA, WV, TN).
+
 ## 2026-12-13 07:25 UTC
 No list changes. Nothing removed (ggpd-2026-12-12 ended <1 day ago). Re-read THP Dec 2026 PDF: all Sobriety rows in range already in list (Fayette rows are DL/seat-belt, skipped).
 Skipped: South Dakota HP December (dakotanewsnow: 14 counties, no dates/places); Austin DWI initiative (not a checkpoint); Fresno DUI patrols (not a checkpoint); other search hits were 2025 or earlier.
