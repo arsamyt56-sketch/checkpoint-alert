@@ -51,6 +51,10 @@ The app reads `checkpoints.json`. Add one entry for each announced checkpoint:
 - `"exact": false` (optional) marks announcements that only name the city ("undisclosed location").
   Put the pin at the city center. The app then says "exact spot not announced" and doesn't send
   "checkpoint ahead" alerts for that checkpoint.
+- `"time": false` (optional) marks announcements that give the date and place but no hours (for example
+  the Tennessee Highway Patrol's monthly list). Set `start` to midnight and `end` to 6 AM the next
+  morning, local time, and say so in `note`. The app shows "time not announced" and never shows it
+  as "active now". Use this only when the date and place come from the agency; never guess hours.
 
 Only list checkpoints that law enforcement has published. Police usually announce them ahead of
 time, from a few days before up to the day of, so the app can show upcoming and active ones. If

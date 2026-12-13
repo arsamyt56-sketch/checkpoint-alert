@@ -2,6 +2,10 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-13 07:10 UTC (manual)
+Added: 40 Tennessee Highway Patrol sobriety checkpoints for Dec 18–31 from the THP December 2026 schedule (https://www.tn.gov/content/dam/tn/safety/documents/thp-checkpoints/2026/DECEMBER.pdf), as `"time": false` (THP gives date and place, no hours). 8 pinned at the intersection; the rest at the county with the exact spot in `note` and `"exact": false`.
+New feed field `"time": false` documented in README. The PDF downloads with `curl --http2` and a browser User-Agent.
+
 ## 2026-12-12 21:14 UTC
 No list changes. Nothing removed (hbpd/dublin/fpd ended under 1 day ago). No new details found for ggpd-2026-12-12 (search only returned other years).
 Skipped: Fresno PD Dec 12-13 (gvwire, Dec 10 2026: overnight DUI patrols, not a checkpoint); Bakersfield PD Dec 18 (turnto23 page undated, year unclear); Austin DWI initiative and SD Highway Patrol (no specific dates/locations); THP Dec 2026 PDF (blocked); Franklin Co. OH sheriff, SFPD, Santa Monica, Garden Grove city news pages (no new Dec 2026 checkpoints in range).
