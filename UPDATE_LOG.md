@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-13 21:15 UTC
+No list changes. Nothing removed; no updates to entries starting within 2 days. THP Dec PDF re-read: all 40 Sobriety rows in range already in list.
+Skipped: South Dakota HP December and Yates County NY holiday campaign (opened; no dates/places); Austin DWI initiative (not a checkpoint); other hits 2025 or earlier.
+Blocked: none. Needs review: none. States with checkpoints in next 14 days: 3 (CA, WV, TN).
+
 ## 2026-12-13 17:20 UTC
 Removed: hbpd-2026-12-11, dublin-ps-2026-12-11, fpd-2026-12-11 (ended >1 day ago). No additions or updates.
 Searched CA/OH/TX/national terms; all hits 2025 or earlier. Skipped: South Dakota HP December (no dates/places); Austin DWI initiative (not a checkpoint). THP list unchanged.
