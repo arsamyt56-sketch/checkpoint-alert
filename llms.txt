@@ -4,12 +4,15 @@
 
 - Only law-enforcement announcements are listed (police departments, sheriffs, state police, highway patrols). Driver-reported police sightings are never included.
 - Each checkpoint has an agency, a date and time window (local time), a location, and a link to the announcement.
-- Some states don't conduct sobriety checkpoints; others announce only the date and city.
+- 12 states prohibit or don't use sobriety checkpoints: Alaska, Idaho, Iowa, Michigan, Minnesota, Montana, Oregon, Rhode Island, Texas, Washington, Wisconsin and Wyoming. The other 38 states and Washington, D.C. allow them (New Hampshire, South Carolina and Utah need a judge's approval for each one). Some agencies announce only the date and city.
+- The U.S. Supreme Court ruled in 1990 (Michigan Dept. of State Police v. Sitz) that sobriety checkpoints don't violate the Fourth Amendment.
 - The app keeps your location on your phone. No account, no ads, no tracking.
 - The app encourages a safe ride home for anyone who has been drinking.
 
 ## Pages
 
 - [Home, pricing and FAQ](https://checkpointtonight.com/): how it works, how many checkpoints are announced this week, by state
+- [DUI checkpoints by state](https://checkpointtonight.com/dui-checkpoints/): every state's checkpoint status and how many checkpoints are announced for the next two weeks, updated twice a day
+- One page per state, e.g. [California](https://checkpointtonight.com/dui-checkpoints/california/), [Texas](https://checkpointtonight.com/dui-checkpoints/texas/), [Florida](https://checkpointtonight.com/dui-checkpoints/florida/), [New York](https://checkpointtonight.com/dui-checkpoints/new-york/): the URL pattern is /dui-checkpoints/<state-name>/
 - [Support](https://checkpointtonight.com/support.html)
 - [Privacy policy](https://checkpointtonight.com/privacy.html)
