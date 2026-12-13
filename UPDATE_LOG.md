@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-13 07:25 UTC
+No list changes. Nothing removed (ggpd-2026-12-12 ended <1 day ago). Re-read THP Dec 2026 PDF: all Sobriety rows in range already in list (Fayette rows are DL/seat-belt, skipped).
+Skipped: South Dakota HP December (dakotanewsnow: 14 counties, no dates/places); Austin DWI initiative (not a checkpoint); Fresno DUI patrols (not a checkpoint); other search hits were 2025 or earlier.
+Blocked: none. Needs review: none.
+
 ## 2026-12-13 07:10 UTC (manual)
 Added: 40 Tennessee Highway Patrol sobriety checkpoints for Dec 18–31 from the THP December 2026 schedule (https://www.tn.gov/content/dam/tn/safety/documents/thp-checkpoints/2026/DECEMBER.pdf), as `"time": false` (THP gives date and place, no hours). 8 pinned at the intersection; the rest at the county with the exact spot in `note` and `"exact": false`.
 New feed field `"time": false` documented in README. The PDF downloads with `curl --http2` and a browser User-Agent.
