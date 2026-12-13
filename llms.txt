@@ -1,6 +1,6 @@
 # Checkpoint Tonight
 
-> Checkpoint Tonight is an iPhone app that shows DUI and sobriety checkpoints that US police have publicly announced, with alerts when one is announced near you and when you get close to an active one. Every checkpoint links to its official announcement. The list is updated twice a day. It costs $29.99 a year or $6.99 a month after a 7-day free trial.
+> Checkpoint Tonight is an iPhone app that shows DUI and sobriety checkpoints that US police have publicly announced, with alerts when one is announced near you and when you get close to an active one. Every checkpoint links to its official announcement. The list is updated four times a day. It costs $29.99 a year or $6.99 a month after a 7-day free trial.
 
 - Only law-enforcement announcements are listed (police departments, sheriffs, state police, highway patrols). Driver-reported police sightings are never included.
 - Each checkpoint has an agency, a date and time window (local time), a location, and a link to the announcement.
@@ -12,7 +12,7 @@
 ## Pages
 
 - [Home, pricing and FAQ](https://checkpointtonight.com/): how it works, how many checkpoints are announced this week, by state
-- [DUI checkpoints by state](https://checkpointtonight.com/dui-checkpoints/): every state's checkpoint status and how many checkpoints are announced for the next two weeks, updated twice a day
+- [DUI checkpoints by state](https://checkpointtonight.com/dui-checkpoints/): every state's checkpoint status and how many checkpoints are announced for the next two weeks, updated four times a day
 - One page per state, e.g. [California](https://checkpointtonight.com/dui-checkpoints/california/), [Texas](https://checkpointtonight.com/dui-checkpoints/texas/), [Florida](https://checkpointtonight.com/dui-checkpoints/florida/), [New York](https://checkpointtonight.com/dui-checkpoints/new-york/): the URL pattern is /dui-checkpoints/<state-name>/
 - [Support](https://checkpointtonight.com/support.html)
 - [Privacy policy](https://checkpointtonight.com/privacy.html)

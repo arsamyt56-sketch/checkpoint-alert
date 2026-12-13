@@ -277,7 +277,7 @@ def state_page(code: str, starts: list[datetime], by_state: dict[str, list[datet
         title = f"DUI Checkpoints in {name} This Week | Checkpoint Tonight"
         count_text = f"{n} announced for the next two weeks" if n else "none announced yet this week"
         description = (f"DUI and sobriety checkpoints in {name}: {count_text}. Only official police "
-                       "announcements, updated twice a day. Get alerts in the Checkpoint Tonight app.")
+                       "announcements, updated four times a day. Get alerts in the Checkpoint Tonight app.")
 
     faqs = [
         (f"Are there DUI checkpoints in {name} this weekend?", weekend),
@@ -319,7 +319,7 @@ def state_page(code: str, starts: list[datetime], by_state: dict[str, list[datet
     how = "" if banned else f"""    <h2>How {html.escape(name)} checkpoints are announced</h2>
     <p>Police departments, sheriffs and state police usually publish the date and time a few days ahead, in a
     press release or on social media, and sometimes reveal the exact spot on the day. Checkpoint Tonight checks
-    for new announcements twice a day, maps them and links each one to its source.</p>
+    for new announcements four times a day, maps them and links each one to its source.</p>
 """
 
     body = f"""    <nav class="crumbs"><a href="/">Home</a> › <a href="/dui-checkpoints/">By state</a> › {html.escape(name)}</nav>
@@ -352,7 +352,7 @@ def hub_page(by_state: dict[str, list[datetime]], updated: datetime) -> str:
     allowed = [c for c in STATES if c not in NO_CHECKPOINTS]
     path = "/dui-checkpoints/"
     title = "DUI Checkpoints by State This Week | Checkpoint Tonight"
-    description = (f"DUI checkpoints announced by police in every state, updated twice a day. Sobriety "
+    description = (f"DUI checkpoints announced by police in every state, updated four times a day. Sobriety "
                    f"checkpoints are used in {len(allowed) - 1} states and Washington, D.C.; "
                    f"{len(NO_CHECKPOINTS)} states don't use them.")
     if total:
@@ -388,7 +388,7 @@ def hub_page(by_state: dict[str, list[datetime]], updated: datetime) -> str:
          "them, and some require a judge's approval for each one."),
         ("How do I find DUI checkpoints near me?",
          "Police often announce checkpoints a few days ahead in press releases and on social media. Checkpoint "
-         "Tonight collects those announcements twice a day, shows the ones near you on a map and alerts you "
+         "Tonight collects those announcements four times a day, shows the ones near you on a map and alerts you "
          "before one starts."),
         ("When are DUI checkpoints most common?",
          "Police hold more checkpoints on weekend nights and around holidays such as New Year's Eve, the Fourth "
