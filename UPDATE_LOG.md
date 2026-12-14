@@ -2,6 +2,11 @@
 
 Each update of `checkpoints.json` adds a short entry here, newest first.
 
+## 2026-12-14 01:20 UTC
+No list changes. Nothing removed (ggpd-2026-12-12 ended <1 day ago); no updates to entries starting within 2 days. THP Dec PDF re-read: all 40 Sobriety rows dated Dec 18-31 already in list.
+Skipped: Nashville Dec 18 checkpoint (page published Dec 2024); South Dakota HP December and Yates County NY (no dates/places); Austin DWI initiative (not a checkpoint); other hits 2025 or earlier.
+Blocked: none. Needs review: none. States with checkpoints in next 14 days: 3 (CA, WV, TN).
+
 ## 2026-12-13 21:15 UTC
 No list changes. Nothing removed; no updates to entries starting within 2 days. THP Dec PDF re-read: all 40 Sobriety rows in range already in list.
 Skipped: South Dakota HP December and Yates County NY holiday campaign (opened; no dates/places); Austin DWI initiative (not a checkpoint); other hits 2025 or earlier.
